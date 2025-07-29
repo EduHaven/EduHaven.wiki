@@ -75,14 +75,61 @@ git commit -m "Fix: Brief description of what you fixed"
 git push origin fix-issue-description
 ```
 
-### 7. Create a Pull Request
-- Go to your fork on GitHub
-- Click "Compare & pull request" 
-- Write a clear title and description
-- Include "Fixes #issue-number"
-- Submit and wait for review!
+## 7. Create a Pull Request
+
+**What is a Pull Request?**  
+It’s your way of saying “Hey, I made some improvements. Can you include them in the main project?”
+
+### How to Create One
+1. Go to your forked repository on GitHub  
+2. You should see a yellow banner saying **Compare & pull request** – click it  
+3. If you don’t see that, click the **Pull requests** tab, then **New pull request**
+
+### Writing a Good Pull Request
+
+**Title**  
+- Good: Fix navigation menu bug on mobile  
+- Bad: Fixed stuff
+
+**Description**  
+- **What I did**  
+  - Fixed the navigation menu that wasn’t working on mobile devices  
+  - Updated the CSS to make buttons more responsive  
+- **How to test**  
+  1. Open the website on a phone or make your browser window very small  
+  2. Try clicking the menu button  
+  3. The menu should now open properly  
+- **Fixes** #123  
+
+> **Important:** Always include “Fixes #issue-number” to link your PR to the issue!
 
 ---
+
+## 🐛 What If You Can’t Find an Issue?
+
+You can create your own issue if you find problems or have ideas!
+
+### When to Create an Issue
+- You found a bug (something that doesn’t work)  
+- You have an idea for improvement  
+- You noticed missing or confusing documentation  
+- You want to add a new feature  
+
+### How to Write a Good Issue
+
+#### For Bugs  
+- **What happened:** The login button doesn’t work when I click it  
+- **What I expected:** The login form should appear  
+- **How to reproduce:**  
+  1. Go to the homepage  
+  2. Click the “Login” button  
+  3. Nothing happens  
+- **Screenshots:** [Add a screenshot if helpful]
+
+#### For New Features  
+- **What I want to add:** A dark mode toggle button  
+- **Why it would be helpful:** Many users prefer dark themes, especially when coding at night  
+- **How it might work:** Add a button in the header that switches between light and dark themes  
 
 ## 📋 Contribution Rules & Guidelines
 
